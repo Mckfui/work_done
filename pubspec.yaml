@@ -1,0 +1,46 @@
+name: workdone
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/images/
+
+  fonts:
+    - family: OpenSans
+      fonts:
+        - asset: assets/fonts/OpenSans/OpenSans-light.ttf
+          weight: 300
+          # style: Light
+        - asset: assets/fonts/OpenSans/OpenSans-Regular.ttf
+          weight: 400
+          # style: Regular
+        - asset: assets/fonts/OpenSans/OpenSans-Medium.ttf
+          weight: 500
+          # style: Medium
+        - asset: assets/fonts/OpenSans/OpenSans-Bold.ttf
+          weight: 700
+          # style: Bold
+
